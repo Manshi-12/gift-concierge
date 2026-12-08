@@ -1,0 +1,20 @@
+{
+  "name": "gift-concierge",
+  "version": "0.1.0",
+  "description": "Never miss a birthday or anniversary: saves dates to your Calendar, keeps a people list in your Notion, and prepares a personal message, Canva card, ready-to-send email and gift ideas.",
+  "author": {
+    "name": "Manshi Dwivedi"
+  },
+  "homepage": "https://github.com/Manshi-12/gift-concierge",
+  "repository": "https://github.com/Manshi-12/gift-concierge",
+  "privacyPolicyUrl": "https://github.com/Manshi-12/gift-concierge/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "birthday",
+    "anniversary",
+    "gifts",
+    "reminders",
+    "calendar",
+    "greeting-card"
+  ]
+}

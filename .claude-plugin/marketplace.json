@@ -1,0 +1,15 @@
+{
+  "name": "manshi-gift-concierge",
+  "description": "Install gift-concierge by Manshi Dwivedi: Never miss a birthday or anniversary: saves dates to your Calendar, keeps a people list in your Notion, and prepares a personal message, Canva card, ready-to-send email and gift ideas.",
+  "owner": {
+    "name": "Manshi Dwivedi",
+    "url": "https://github.com/Manshi-12"
+  },
+  "plugins": [
+    {
+      "name": "gift-concierge",
+      "source": "./",
+      "description": "Never miss a birthday or anniversary: saves dates to your Calendar, keeps a people list in your Notion, and prepares a personal message, Canva card, ready-to-send email and gift ideas."
+    }
+  ]
+}
